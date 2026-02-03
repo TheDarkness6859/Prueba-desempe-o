@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": 1770083761555,
+      "email": "S@gmail.com",
+      "rol": "admin",
+      "user": "Juan"
+    },
+    {
+      "id": 1770083761555,
+      "email": "S@gmail.com",
+      "rol": "user",
+      "user": "Juan "
+    }
+  ],
+  "tasks": []
+}

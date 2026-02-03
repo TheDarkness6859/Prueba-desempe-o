@@ -1,0 +1,49 @@
+Task managment.
+
+In this website you can create, delete and edit yours cards, also you can join like admin or user for watch differents pages and information
+
+Technology:
+-HTML 5
+-CSS
+-Bootsrap v5.3.8
+-Json-server 1.0.0-beta.5
+
+Installation:
+-Clone the repository () or download zip file from github repository
+-open in your vs code or another app
+
+Use:
+-Frist create account in the website
+-Then you can create a task push the button add
+-Complete the information and add the task
+-You can watch the tasks and its features like description, title...
+-You can push delete for delete your task or push edit for change the features of your task
+
+Author:
+-Emmanuel Suarez Garcia: 
+    correo: suarezgarcia939@gmail.com 
+    ID: 1033186879
+
+
+Files:
+
+Script is module.
+
+index.html
+db.json
+README
+templates:
+    dashboard.html
+    user.html
+    userProfile.html
+app:
+    api.js
+    app.js
+    elements.js
+    functions.js
+    index.js
+    listeners.js
+css:
+    style.css
+
+
